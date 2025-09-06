@@ -56,7 +56,7 @@ public class User implements UserDetails {
 
     @Enumerated(value = EnumType.STRING)
     // SELF, GOOGLE, FACEBOOK, TWITTER, LINKEDIN, GITHUB
-    private Providers provider = Providers.SELF;
+    private Providers providers = Providers.SELF;
     private String providerUserId;
 
     // add more fields if needed

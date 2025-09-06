@@ -68,7 +68,7 @@ public class OAuthAuthenicationSuccessHandler implements AuthenticationSuccessHa
             user.setProfilePic(oauthUser.getAttribute("picture").toString());
             user.setName(oauthUser.getAttribute("name").toString());
             user.setProviderUserId(oauthUser.getName());
-            user.setProvider(Providers.GOOGLE);
+            user.setProviders(Providers.GOOGLE);
             user.setAbout("This account is created using google.");
 
         } else if (authorizedClientRegistrationId.equalsIgnoreCase("github")) {
@@ -85,7 +85,7 @@ public class OAuthAuthenicationSuccessHandler implements AuthenticationSuccessHa
             user.setProfilePic(picture);
             user.setName(name);
             user.setProviderUserId(providerUserId);
-            user.setProvider(Providers.GITHUB);
+            user.setProviders(Providers.GITHUB);
 
             user.setAbout("This account is created using github");
         }
