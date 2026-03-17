@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html
+  lang="en"
+  th:replace="~{base :: parent(~{::#content},~{::title},~{::script})}"
+>
+  <head>
+    <title>Send Message</title>
+  </head>
+  <body>
+    <div id="content">
+      <div th:if="${loggedInUser}">
+        <div data-th-replace="~{user/sidebar :: sidebar}"></div>
+      </div>
+
+      <div class="sm:pl-64 pt-20" style="height: 1000px">
+        <div class="grid grid-cols-12">
+          <div class="col-span-3"></div>
+          <div class="col-span-12 md:col-span-6">
+            <div
+              class="card block p-6 bg-white border border-gray-200 rounded-lg shadow hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700"
+            >
+              <div data-th-replace="message::messagebox"></div>
+
+              <h1 class="text-2xl font-semibold">Send a Direct Message</h1>
+              <p class="text-gray-500">
+                Fill this form to send a direct message to support or another user.
+              </p>
+
+              <form
+                data-th-action="@{'/user/message'}"
+                data-th-object="${messageForm}"
+                method="post"
+                class="mt-8"
+              >
+                <!-- Name -->
+                <div class="mb-3">
+                  <label class="block mb-2 text-sm font-medium text-gray-900">Your Name</label>
+                  <input
+                    data-th-field="*{senderName}"
+                    type="text"
+                    placeholder="Enter your name"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                  />
+                </div>
+
+                <!-- Email -->
+                <div class="mb-3">
+                  <label class="block mb-2 text-sm font-medium text-gray-900">Email</label>
+                  <input
+                    data-th-field="*{email}"
+                    type="email"
+                    placeholder="you@example.com"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                  />
+                </div>
+
+                <!-- Phone -->
+                <div class="mb-3">
+                  <label class="block mb-2 text-sm font-medium text-gray-900">Phone</label>
+                  <input
+                    data-th-field="*{phone}"
+                    type="text"
+                    placeholder="9876543210"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                  />
+                </div>
+
+                <!-- Subject -->
+                <div class="mb-3">
+                  <label class="block mb-2 text-sm font-medium text-gray-900">Subject</label>
+                  <input
+                    data-th-field="*{subject}"
+                    type="text"
+                    placeholder="Enter subject"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                  />
+                </div>
+
+                <!-- Message -->
+                <div class="mb-3">
+                  <label class="block mb-2 text-sm font-medium text-gray-900">Message</label>
+                  <textarea
+                    data-th-field="*{messageBody}"
+                    rows="4"
+                    placeholder="Write your message..."
+                    class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500"
+                  ></textarea>
+                </div>
+
+                <!-- Buttons -->
+                <div class="text-center">
+                  <button
+                    type="submit"
+                    class="px-3 py-2 bg-black text-white rounded hover:bg-gray-800"
+                  >
+                    Send Message
+                  </button>
+                  <button
+                    type="reset"
+                    class="px-3 py-2 bg-gray-600 text-white rounded hover:bg-gray-700"
+                  >
+                    Reset
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script data-th-src="@{'/js/admin.js'}"></script>
+  </body>
+</html>

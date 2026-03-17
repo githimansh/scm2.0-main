@@ -1,17 +1,82 @@
 <!DOCTYPE html>
 <html lang="en" th:replace="~{base :: parent(~{::#content},~{::title},~{})}">
   <head>
-  
-    <title>
-      Services
-    </title>
+    <title>Services | Smart Contact Manager</title>
   </head>
   <body>
-    <section id="content">
-      <h1>Welcome to services page</h1>
-      <h2>Services offered by SCM</h2>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas dolore assumenda rerum harum mollitia incidunt nesciunt dignissimos esse dicta reprehenderit quam, quisquam aspernatur enim consequatur accusamus, minima alias odit ducimus.<10></10>
-    </section>
+    <section id="content" class="px-6 py-10 bg-gray-50 min-h-screen">
+      <!-- Hero Section -->
+      <div class="text-center mb-12">
+        <h1 class="text-4xl font-bold text-indigo-600 mb-4">
+          Our Services
+        </h1>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          At Smart Contact Manager, we offer powerful and secure services
+          designed to make managing your contacts effortless. From individuals
+          to businesses, our services ensure your data is safe, organized, and
+          always accessible.
+        </p>
+      </div>
 
+      <!-- Services Grid -->
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Service 1 -->
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h2 class="text-xl font-semibold text-indigo-500 mb-2">🔐 Secure Contact Storage</h2>
+          <p class="text-gray-600">
+            Store all your personal and professional contacts with
+            industry-standard encryption and authentication for complete peace of mind.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h2 class="text-xl font-semibold text-indigo-500 mb-2">☁️ Cloud Synchronization</h2>
+          <p class="text-gray-600">
+            Access your contacts anytime, anywhere, and from any device with
+            real-time cloud sync. Your data follows you wherever you go.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h2 class="text-xl font-semibold text-indigo-500 mb-2">🔑 Multiple Login Options</h2>
+          <p class="text-gray-600">
+            Sign in securely using Google, GitHub, or Email for a seamless and
+            flexible login experience.
+          </p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h2 class="text-xl font-semibold text-indigo-500 mb-2">✅ Email Verification</h2>
+          <p class="text-gray-600">
+            Protect your account with verified email access to ensure only you
+            have control of your contacts.
+          </p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h2 class="text-xl font-semibold text-indigo-500 mb-2">🔄 Seamless Integrations</h2>
+          <p class="text-gray-600">
+            Import, export, and manage contacts easily with smooth integrations
+            across platforms and devices.
+          </p>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+          <h2 class="text-xl font-semibold text-indigo-500 mb-2">📊 Smart Insights</h2>
+          <p class="text-gray-600">
+            Get analytics and relationship tracking to better understand your
+            network and improve connections.
+          </p>
+        </div>
+      </div>
+
+      <!-- Call to Action -->
+      
+    </section>
   </body>
 </html>
